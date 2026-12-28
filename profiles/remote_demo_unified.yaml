@@ -1,0 +1,90 @@
+schema_version: 1
+
+application:
+  code: open_unified
+  topology: unified
+  display_name: SX Open
+  default_locale: ru
+
+identity:
+  android_application_id: com.sharix.open.unified
+  ios_bundle_id: com.sharix.open.unified
+  ios_minimum_version: '15.0'
+
+service:
+  code: open
+
+backend:
+  base_url: https://testopen1.sharix-app.org
+  api_path: /dbsynce/api/v1
+  auth_path: /my/api/v1/auth
+  connect_timeout_seconds: 20
+  receive_timeout_seconds: 30
+
+xmpp:
+  enabled: true
+  # The selected server supplies the XMPP domain/MUC service.  Empty
+  # connection host + port 0 means DNS SRV discovery (Monal-style).
+  host: ''
+  port: 0
+  connection_tls_mode: auto
+  domain: ''
+  muc_domain: ''
+  require_ssl: true
+  use_stream_management: true
+  automatic_reconnection: true
+  auth_mode: same_as_platform
+  resource_prefix: sharix-mobile
+
+push:
+  enabled: true
+  app_code: open_unified
+
+features:
+  customer: true
+  provider: true
+  constructor: true
+  payments: true
+  rating: true
+  maps: true
+  background_location: true
+  voice_messages: false
+  bluetooth: false
+
+maps:
+  tile_url: https://tile.openstreetmap.org/{z}/{x}/{y}.png
+  attribution: OpenStreetMap contributors
+  initial_latitude: 55.751244
+  initial_longitude: 37.618423
+  initial_zoom: 13
+
+branding:
+  logo_url: ''
+
+firebase:
+  api_key: ''
+  app_id_android: ''
+  app_id_ios: ''
+  messaging_sender_id: ''
+  project_id: ''
+  storage_bucket: ''
+  ios_bundle_id: com.sharix.open.unified
+
+location:
+  distance_filter_meters: 15
+  interval_seconds: 10
+  foreground_notification_title: Выполняется заказ
+  foreground_notification_text: Геопозиция передаётся участникам заказа
+
+development:
+  mock_api: false
+  remote_demo: true
+  remote_demo_servers:
+    - https://testopen1.sharix-app.org
+    - https://testopen.sharix-app.org
+    - https://assist.sharix-app.org
+    - https://drive.sharix-app.org
+    - https://sports.sharix-app.org
+    - https://guide.sharix-app.org
+  log_http: true
+  log_xmpp: false

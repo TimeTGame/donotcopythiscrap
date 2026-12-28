@@ -1,0 +1,78 @@
+schema_version: 1
+
+application:
+  code: assist_demo
+  topology: unified
+  display_name: ShariX Assist
+  default_locale: ru
+
+identity:
+  android_application_id: org.sharix.assist.demo.unified
+  ios_bundle_id: org.sharix.assist.demo.unified
+
+service:
+  code: assist_demo
+
+backend:
+  base_url: https://testopen1.sharix-app.org
+  api_path: /dbsynce/api/v1
+  auth_path: /my/api/v1/auth
+  connect_timeout_seconds: 20
+  receive_timeout_seconds: 30
+
+xmpp:
+  enabled: true
+  host: msg.example.org
+  port: 5222
+  domain: msg.example.org
+  muc_domain: conference.msg.example.org
+  require_ssl: true
+  use_stream_management: true
+  automatic_reconnection: true
+  auth_mode: same_as_platform
+  resource_prefix: sharix-mobile
+
+push:
+  enabled: true
+  app_code: assist_demo_unified
+
+features:
+  customer: true
+  provider: true
+  constructor: true
+  payments: true
+  rating: true
+  maps: true
+  background_location: true
+  voice_messages: true
+  bluetooth: false
+
+maps:
+  tile_url: https://tile.openstreetmap.org/{z}/{x}/{y}.png
+  attribution: OpenStreetMap contributors
+  initial_latitude: 55.751244
+  initial_longitude: 37.618423
+  initial_zoom: 13
+
+branding:
+  logo_url: ''
+
+firebase:
+  api_key: ''
+  app_id_android: ''
+  app_id_ios: ''
+  messaging_sender_id: ''
+  project_id: ''
+  storage_bucket: ''
+  ios_bundle_id: org.sharix.assist.demo.unified
+
+location:
+  distance_filter_meters: 15
+  interval_seconds: 10
+  foreground_notification_title: Выполняется заказ
+  foreground_notification_text: Геопозиция передаётся участникам заказа
+
+development:
+  mock_api: false
+  log_http: false
+  log_xmpp: false

@@ -1,0 +1,12 @@
+include: package:flutter_lints/flutter.yaml
+
+analyzer:
+  exclude:
+    - build/**
+    - lib/generated/**
+
+linter:
+  rules:
+    always_use_package_imports: true
+    prefer_final_locals: true
+    use_super_parameters: true
