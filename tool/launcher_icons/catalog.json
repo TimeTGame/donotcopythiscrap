@@ -1,0 +1,153 @@
+{
+  "com.sharix.assist": {
+    "origin": "https://assist.sharix-app.org",
+    "code": "assist_customer",
+    "topology": "customer",
+    "style": "source",
+    "full_bleed": true,
+    "master": "assist-original.png"
+  },
+  "com.sharix.assist.pro": {
+    "origin": "https://assist.sharix-app.org",
+    "code": "assist_provider",
+    "topology": "provider",
+    "style": "source",
+    "full_bleed": true,
+    "master": "assist-provider-original.png"
+  },
+  "com.sharix.assist.staff": {
+    "origin": "https://assist.sharix-app.org",
+    "code": "assist_staff",
+    "topology": "staff",
+    "style": "tealInk",
+    "full_bleed": true,
+    "master": "assist-original.png"
+  },
+  "com.sharix.drive": {
+    "origin": "https://drive.sharix-app.org",
+    "code": "drive_customer",
+    "topology": "customer",
+    "style": "source",
+    "full_bleed": true,
+    "master": "drivelite-original.png"
+  },
+  "com.sharix.drive.pro": {
+    "origin": "https://drive.sharix-app.org",
+    "code": "drive_provider",
+    "topology": "provider",
+    "style": "monochrome",
+    "full_bleed": true,
+    "master": "drivelite-original.png"
+  },
+  "com.sharix.drive.staff": {
+    "origin": "https://drive.sharix-app.org",
+    "code": "drive_staff",
+    "topology": "staff",
+    "style": "blueInk",
+    "full_bleed": true,
+    "master": "drivelite-original.png"
+  },
+  "com.sharix.cs": {
+    "origin": "https://study.sharix-app.org",
+    "code": "cs_unified",
+    "topology": "unified",
+    "style": "source",
+    "full_bleed": false
+  },
+  "com.sharix.sports": {
+    "origin": "https://sports.sharix-app.org",
+    "code": "sports_unified",
+    "topology": "unified",
+    "style": "source",
+    "full_bleed": true
+  },
+  "com.sharix.sports.staff": {
+    "origin": "https://sports.sharix-app.org",
+    "code": "sports_staff",
+    "topology": "staff",
+    "style": "monochrome",
+    "full_bleed": true
+  },
+  "com.sharix.guide": {
+    "origin": "https://guide.sharix-app.org",
+    "code": "guide_customer",
+    "topology": "customer",
+    "style": "source",
+    "full_bleed": true
+  },
+  "com.sharix.guide.pro": {
+    "origin": "https://guide.sharix-app.org",
+    "code": "guide_provider",
+    "topology": "provider",
+    "style": "source",
+    "full_bleed": true
+  },
+  "com.sharix.start": {
+    "origin": "https://start.sharix-app.org",
+    "code": "start_unified",
+    "topology": "unified",
+    "style": "source",
+    "full_bleed": true
+  },
+  "com.sharix.mediation": {
+    "origin": "https://mediation.sharix-app.org",
+    "code": "mediation_customer",
+    "topology": "customer",
+    "style": "source",
+    "full_bleed": true
+  },
+  "com.sharix.mediation.pro": {
+    "origin": "https://mediation.sharix-app.org",
+    "code": "mediation_provider",
+    "topology": "provider",
+    "style": "split",
+    "full_bleed": true
+  },
+  "com.sharix.mediation.staff": {
+    "origin": "https://mediation.sharix-app.org",
+    "code": "mediation_staff",
+    "topology": "staff",
+    "style": "monochrome",
+    "full_bleed": true
+  },
+  "com.sharix.livingtickets": {
+    "origin": "https://livingtickets.ru",
+    "code": "livingtickets_customer",
+    "topology": "customer",
+    "style": "source",
+    "full_bleed": true,
+    "master": "livingtickets-customer.png"
+  },
+  "com.sharix.livingtickets.pro": {
+    "origin": "https://livingtickets.ru",
+    "code": "livingtickets_provider",
+    "topology": "provider",
+    "style": "source",
+    "full_bleed": true,
+    "master": "livingtickets-provider.png"
+  },
+  "com.sharix.coop": {
+    "origin": "https://coop.sharix-app.org",
+    "code": "coop_unified",
+    "topology": "unified",
+    "style": "source",
+    "full_bleed": true,
+    "master": "coop-unified.png"
+  },
+  "com.sharix.office": {
+    "origin": "https://office.sharix-app.org",
+    "code": "office_customer",
+    "topology": "customer",
+    "style": "source",
+    "full_bleed": true,
+    "master": "office-customer.png"
+  },
+  "com.sharix.office.pro": {
+    "origin": "https://office.sharix-app.org",
+    "code": "office_provider",
+    "topology": "provider",
+    "style": "source",
+    "full_bleed": true,
+    "master": "office-provider.png"
+  }
+}

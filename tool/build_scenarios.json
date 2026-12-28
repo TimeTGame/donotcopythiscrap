@@ -1,0 +1,33 @@
+{
+  "schema": "sharix.flutter.build-scenarios.v1",
+  "scenarios": [
+    {
+      "code": "customer",
+      "topology": "customer",
+      "label": "Приложение клиента",
+      "label_en": "Customer app",
+      "fixed_server": true
+    },
+    {
+      "code": "provider",
+      "topology": "provider",
+      "label": "Приложение исполнителя",
+      "label_en": "Provider app",
+      "fixed_server": true
+    },
+    {
+      "code": "unified",
+      "topology": "unified",
+      "label": "Все сценарии",
+      "label_en": "All scenarios",
+      "fixed_server": true
+    },
+    {
+      "code": "staff",
+      "topology": "staff",
+      "label": "Приложение сотрудника",
+      "label_en": "Staff app",
+      "fixed_server": true
+    }
+  ]
+}
